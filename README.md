@@ -5,10 +5,12 @@ A ideia é centralizar todo o material em um único espaço, permitindo fácil a
 
 ## Estrutura do repositório
 
-- `Econometria/` → Trabalhos e códigos produzidos na disciplina de Econometria.  
-- `Ext-DadosPainel/` → 
-- `Ext-SeriesTemporais/` →
-- *(outras pastas serão adicionadas conforme novas disciplinas e projetos forem incluídos).*
+- [Econometria](Econometria/) reúne trabalhos de disciplina, atividades de extensão e aplicações em economia.
+  - [Extensão em dados em painel](Econometria/Ext-DadosPainel/)
+  - [Extensão em séries temporais](Econometria/Ext-SeriesTemporais/)
+- [Programação](Programacao/) reúne cursos e projetos de disciplina.
+  - [Prog-Economia](Programacao/Prog-Economia/) contém aulas e exercícios de introdução ao Python.
+  - [POO](Programacao/POO/) é um jogo em turnos desenvolvido em Java.
 
 ## Objetivo
 
