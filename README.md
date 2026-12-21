@@ -8,9 +8,13 @@ A ideia é centralizar todo o material em um único espaço, permitindo fácil a
 - [Econometria](Econometria/) reúne trabalhos de disciplina, atividades de extensão e aplicações em economia.
   - [Extensão em dados em painel](Econometria/Ext-DadosPainel/)
   - [Extensão em séries temporais](Econometria/Ext-SeriesTemporais/)
+  - [Trabalho de Internacional II](Econometria/Internacional_II/Trabalho_inter_II/) apresenta uma análise da crise de 2008.
 - [Programação](Programacao/) reúne cursos e projetos de disciplina.
   - [Prog-Economia](Programacao/Prog-Economia/) contém aulas e exercícios de introdução ao Python.
   - [POO](Programacao/POO/) é um jogo em turnos desenvolvido em Java.
+  - [data_utils_lab](Programacao/data_utils_lab/) reúne ferramentas Python para tratar, combinar e converter tabelas.
+- [Cursos](Cursos/) reúne materiais de formação.
+  - [Inteligência de Negócios para Segurança Pública](Cursos/OCA-curso-inteligencia-de-negocios/) descreve a proposta e os módulos do curso.
 
 ## Objetivo
 
